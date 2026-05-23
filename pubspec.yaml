@@ -1,0 +1,29 @@
+name: unique_mobile_id
+description: Flutter plugin that returns a stable device identifier across reinstalls. iOS uses native Keychain, Android uses Widevine DRM with fallbacks.
+version: 0.1.0
+homepage: https://github.com/wirdes/unique_mobile_id
+repository: https://github.com/wirdes/unique_mobile_id
+issue_tracker: https://github.com/wirdes/unique_mobile_id/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.wirdes.unique_mobile_id
+        pluginClass: UniqueMobileIdPlugin
+      ios:
+        pluginClass: UniqueMobileIdPlugin
