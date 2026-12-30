@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'unique_mobile_id'
-  s.version          = '0.1.0'
+  s.version          = '0.1.1'
   s.summary          = 'Flutter plugin that returns a stable device identifier across reinstalls.'
   s.description      = <<-DESC
 Returns a persistent device identifier. On iOS the value is generated from
